@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+
+# SPA redirects and security/cache headers live in public/_redirects and public/_headers,
+# so they also work when the dist folder is deployed by drag and drop.

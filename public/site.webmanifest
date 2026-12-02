@@ -1,0 +1,13 @@
+{
+  "name": "RS MAKEOVER",
+  "short_name": "RS MAKEOVER",
+  "description": "Makeup artistry by Rohit Shivvanshi, Nagpur",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#FBE8E0",
+  "background_color": "#FFF5F0",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
